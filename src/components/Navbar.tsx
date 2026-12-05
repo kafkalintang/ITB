@@ -47,3 +47,4 @@ export default function Navbar() {
     </header>
   );
 }
+// ITB - My Future College
