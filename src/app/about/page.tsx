@@ -19,6 +19,8 @@ import {
   Shuffle,
   Globe,
 } from "lucide-react";
+import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 
 const majors = [
     { name: "Teknik Informatika", faculty: "STEI-K", code: "IF", description: "Mempelajari komputasi, algoritma, kecerdasan buatan, dan pengembangan perangkat lunak." },
